@@ -1,6 +1,6 @@
 {
   "name": "json-renderers-from-instructions",
-  "version": "1.8.1",
+  "version": "1.9.1",
   "description": "Focused table specification builder with configurable rows and cells",
   "type": "module",
   "main": "src/index.js",
@@ -17,8 +17,7 @@
   "dependencies": {
     "@keshavsoft/json-to-dom": "^42.1.5",
     "json-renderers-guard": "^1.5.3",
-    "json-renderers-run-instructions": "^1.15.1",
-    "json-renderers-run-options": "^1.2.1",
-    "spec-repo": "^1.19.2"
+    "json-renderers-run-instructions": "^1.23.1",
+    "json-renderers-run-options": "^1.2.1"
   }
 }
